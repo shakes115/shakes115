@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Shaakier Railoun</h1>
 <h3 align="center">A passionate fullstack software developer from South Africa.</h3>
 
-- 🌱 I’m currently learning: **Vue.js**
-
 - 👨‍💻 All of my projects are available at: [https://portfolio-v2-a12fd.web.app/](https://portfolio-v2-a12fd.web.app/)
 
 - 📫 How to reach me: **shaakier.railoun115@gmail.com**
